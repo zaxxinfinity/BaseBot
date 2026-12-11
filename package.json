@@ -1,0 +1,40 @@
+{
+  "name": "zynnshima-base",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot Base Script - Plugins ESM TypeScript by ZynnShima",
+  "main": "index.ts",
+  "type": "module",
+  "directories": {
+    "lib": "lib",
+    "plugins": "plugins"
+  },
+  "scripts": {
+    "start": "tsx index.ts",
+    "dev": "tsx main.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "ZynnShima",
+  "license": "MIT",
+  "dependencies": {
+    "awesome-phonenumber": "^2.68.0",
+    "axios": "^1.7.9",
+    "baileys": "latest",
+    "chalk": "^5.4.1",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "file-type": "^19.6.0",
+    "lru-cache": "^11.0.2",
+    "moment-timezone": "^0.5.46",
+    "node-cache": "^5.1.2",
+    "node-fetch": "^3.3.2",
+    "pino": "^9.6.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
